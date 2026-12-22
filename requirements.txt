@@ -1,6 +1,4 @@
 coverage==4.0.3
-coveralls==1.1
-docopt==0.6.2
 flake8==2.5.4
 flake8-import-order==0.5.3
 flake8-pep257==1.0.5
@@ -13,7 +11,6 @@ pep257==0.7.0
 pep8==1.7.0
 pep8-naming==0.3.3
 pyflakes==1.0.0
-requests==2.20.0
 six==1.10.0
 tox==2.3.1
 
